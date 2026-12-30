@@ -17,3 +17,6 @@ results/**
 !results/**/status.tsv
 !results/**/complete.txt
 geocoding_cache/
+
+# Never track benchmark input copies, including archived runs.
+**/input.csv
